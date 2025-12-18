@@ -1,0 +1,20 @@
+{
+  "minecraft": {
+    "name": "Minecraft Server",
+    "state": "OFFLINE",
+    "running": false,
+    "port": 25565
+  },
+  "csgo": {
+    "name": "CSGO Server",
+    "state": "OFFLINE",
+    "running": false,
+    "port": 27015
+  },
+  "gta": {
+    "name": "GTA Server",
+    "state": "OFFLINE",
+    "running": false,
+    "port": 30120
+  }
+}
